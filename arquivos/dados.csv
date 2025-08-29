@@ -1,0 +1,12 @@
+Id,Nome,Email,DataNascimento,Curso
+1,João Silva,joao.silva@exemplo.com,1990-01-15,Engenharia
+2,Maria Souza,maria.souza@exemplo.com,1992-03-22,Medicina
+3,Pedro Oliveira,pedro.oliveira@exemplo.com,1989-07-11,Direito
+4,Ana Costa,ana.costa@exemplo.com,1995-05-05,Administração
+5,Lucas Almeida,lucas.almeida@exemplo.com,1993-12-30,Arquitetura
+6,Beatriz Lima,beatriz.lima@exemplo.com,1991-11-20,Química
+7,Rafael Pereira,rafael.pereira@exemplo.com,1988-06-09,Física
+8,Larissa Gomes,larissa.gomes@exemplo.com,1994-04-17,Biologia
+9,Gustavo Fernandes,gustavo.fernandes@exemplo.com,1990-10-02,Economia
+10,Juliana Alves,juliana.alves@exemplo.com,1992-09-14,Computação
+5,Lucas Almeida,lucas.almeida@exemplo.com,1993-12-30,Arquitetura
